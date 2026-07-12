@@ -6,7 +6,7 @@ Welcome to my GitHub pages!
 
 ## Major projects
 
-- [Hubitat](https://github.com/kkossev/Hubitat)  
+- [Hubitat Drivers and Apps](https://github.com/kkossev/Hubitat)  
   Hubitat Elevation drivers and apps for Aqara, Tuya, Sonoff, IKEA, Zigbee
   thermostats and TRVs, mmWave presence sensors, valves, switches, buttons,
   sensors, and other smart-home devices.
